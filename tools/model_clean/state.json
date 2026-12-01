@@ -1813,7 +1813,7 @@
 },
 "model/5985.jpg": {
 "sig": "sha1:72b9dfb9700709deed9b7c00e96c2502e92e7f20",
-"ok": false
+"ok": true
 },
 "model/6362.jpg": {
 "sig": "sha1:48a2fd5546b1493562bf64595ed06a6de6ff0f80",
@@ -1841,7 +1841,7 @@
 },
 "model/7096.jpg": {
 "sig": "sha1:5b229d8bbda32c72028e62e679d5e9b8f2590214",
-"ok": false
+"ok": true
 },
 "model/7124.jpg": {
 "sig": "sha1:2a8031a546305fd4e73da328a18fc0e7d6b2d5bc",
@@ -1861,7 +1861,7 @@
 },
 "model/7445.jpg": {
 "sig": "sha1:1dd9cce460fba8f19ed7555c03f6a8096e6c51a7",
-"ok": false
+"ok": true
 },
 "model/7514.jpg": {
 "sig": "sha1:3e3bd95f2c147067220c29a6230f581a866a2959",
