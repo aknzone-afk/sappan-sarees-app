@@ -1874,5 +1874,13 @@
 "model/7595.jpg": {
 "sig": "sha1:73c473229adf9d0d8f335da6fecd9d3991e45932",
 "ok": false
+},
+"model/5629.jpg": {
+"sig": "sha1:ad3035e11a3cc696cbb60b0ca4b5b55b54059d5d",
+"ok": false
+},
+"model/6710.jpg": {
+"sig": "sha1:923cdaf04bd413f5b933047f5e37763f5bb40e53",
+"ok": false
 }
 }
