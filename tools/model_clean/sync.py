@@ -92,7 +92,11 @@ def main(push=False):
             if st and st.get("sig") == sig and not st.get("ok") and name in approved and os.path.exists(os.path.join(REVIEW, name)):
                 os.replace(os.path.join(REVIEW, name), dst)  # approved since the last run
                 st["ok"] = True
-            if st and st.get("sig") == sig:
+            # 3-Dec: an approved photo whose published file is gone (B.B dropped
+            # it from its list for one run, then put it back) is cleaned again
+            # instead of staying "unchanged" and missing for ever
+            lost = bool(st and st.get("ok") and name in approved and not os.path.exists(dst))
+            if st and st.get("sig") == sig and not lost:
                 if st.get("ok") and os.path.exists(dst):
                     good.append("model/" + name)
                 skipped += 1
