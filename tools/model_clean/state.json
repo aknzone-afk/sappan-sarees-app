@@ -1917,6 +1917,14 @@
 },
 "model/7640.jpg": {
 "sig": "sha1:a3d800055848cb252910e26c9f79184bd7b3822b",
+"ok": true
+},
+"model/6234.jpg": {
+"sig": "sha1:0502121cea56b33b727eab7577420318c8cfd324",
 "ok": false
+},
+"model/6777.jpg": {
+"sig": "sha1:e6cc102c617d50ca9f533a1bc23c2e215507b0da",
+"ok": true
 }
 }
