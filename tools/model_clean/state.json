@@ -1990,5 +1990,17 @@
 "model/7624.jpg": {
 "sig": "sha1:c7932cce4b4adb91767d8b75108a8526c121b410",
 "ok": false
+},
+"model/6276.jpg": {
+"sig": "sha1:34b2518e03b10d10d01e36be010066c3140f5d14",
+"ok": false
+},
+"model/6890.jpg": {
+"sig": "sha1:1893b2632369380eb94c43b834b46901a617090f",
+"ok": false
+},
+"model/7589.jpg": {
+"sig": "sha1:43908e6ee37b2020ee1dc3e4d6901e7ff1c2ff20",
+"ok": false
 }
 }
