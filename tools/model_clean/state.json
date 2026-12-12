@@ -2033,7 +2033,7 @@
 },
 "model/6632.jpg": {
 "sig": "sha1:ea2ced07a05217774c732534dc0d57114673b174",
-"ok": false
+"ok": true
 },
 "model/6696.jpg": {
 "sig": "sha1:b6c35eb8ee4d6b75cd38eab1e3a57d73e879ea9a",
@@ -2045,7 +2045,7 @@
 },
 "model/6910.jpg": {
 "sig": "sha1:efe204094096324f0582eea408d31c1c8b32a216",
-"ok": false
+"ok": true
 },
 "model/7178.jpg": {
 "sig": "sha1:b13ed20b3a998215c8630c1ed3653820a107d5a6",
@@ -2057,7 +2057,7 @@
 },
 "model/7398.jpg": {
 "sig": "sha1:057b5b6f911f6c5773fa7bfac125f8317193a699",
-"ok": false
+"ok": true
 },
 "model/7534.jpg": {
 "sig": "sha1:d71d40f92b681dea6aad2b9ed4f55f3b043de6f7",
@@ -2069,6 +2069,30 @@
 },
 "model/7689.jpg": {
 "sig": "sha1:e07c56c76c371d9a786dd06319147b25533cbe43",
+"ok": false
+},
+"model/5224.jpg": {
+"sig": "sha1:85425be50c0941f186a53b4003ea31606a9b9345",
+"ok": false
+},
+"model/6864.jpg": {
+"sig": "sha1:9a45543e182e47d037c03898a3473650d977f1a6",
+"ok": false
+},
+"model/6883.jpg": {
+"sig": "sha1:b265d304ff3cba6158cdb025f478492609870da5",
+"ok": false
+},
+"model/7135.jpg": {
+"sig": "sha1:4ce766a27460af5cf4a96dff90c1355c3d932c9d",
+"ok": false
+},
+"model/7526.jpg": {
+"sig": "sha1:e63b0938a130ad4f71eb6f96bb329d5211c77cba",
+"ok": false
+},
+"model/7678.jpg": {
+"sig": "sha1:f652823848d3840048bc3601523fc8da57712fa1",
 "ok": false
 }
 }
