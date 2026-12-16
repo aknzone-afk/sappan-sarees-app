@@ -2162,5 +2162,13 @@
 "model/7736.jpg": {
 "sig": "sha1:6fa00d9feb0d57859367358a69fab295fbcdb967",
 "ok": false
+},
+"model/6931.jpg": {
+"sig": "sha1:94e7c66a8215bc04d6edbcdd073241a3a1767612",
+"ok": false
+},
+"model/7516.jpg": {
+"sig": "sha1:2000567a11cf06cfccdfc79100cb3c92093e26bd",
+"ok": false
 }
 }
